@@ -1,0 +1,13 @@
+# EEG recordings and any participant-level files stay local
+data/
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+*.csv
+*.xlsx
+
+.venv/
+__pycache__/
+.pytest_cache/

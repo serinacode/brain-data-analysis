@@ -1,0 +1,160 @@
+{
+  "n_participants": 5,
+  "channels": [
+    "O1",
+    "Oz",
+    "O2"
+  ],
+  "epochs": {
+    "EC": {
+      "candidate": 593,
+      "retained": 544
+    },
+    "EO": {
+      "candidate": 585,
+      "retained": 533
+    }
+  },
+  "conditions": {
+    "EC": {
+      "theta_db": {
+        "mean": 15.381,
+        "sd": 4.101,
+        "n": 5
+      },
+      "alpha_db": {
+        "mean": 18.119,
+        "sd": 3.749,
+        "n": 5
+      },
+      "beta_db": {
+        "mean": 13.595,
+        "sd": 1.03,
+        "n": 5
+      },
+      "theta_relative": {
+        "mean": 24.873,
+        "sd": 10.158,
+        "n": 5
+      },
+      "alpha_relative": {
+        "mean": 43.71,
+        "sd": 7.967,
+        "n": 5
+      },
+      "beta_relative": {
+        "mean": 17.428,
+        "sd": 10.193,
+        "n": 5
+      },
+      "peak_frequency": {
+        "mean": 9.853,
+        "sd": 0.734,
+        "n": 5
+      },
+      "peak_height": {
+        "mean": 1.263,
+        "sd": 0.216,
+        "n": 5
+      },
+      "fit_r2": {
+        "mean": 0.975,
+        "sd": 0.018,
+        "n": 5
+      }
+    },
+    "EO": {
+      "theta_db": {
+        "mean": 11.816,
+        "sd": 3.198,
+        "n": 5
+      },
+      "alpha_db": {
+        "mean": 12.324,
+        "sd": 3.301,
+        "n": 5
+      },
+      "beta_db": {
+        "mean": 12.195,
+        "sd": 1.349,
+        "n": 5
+      },
+      "theta_relative": {
+        "mean": 21.963,
+        "sd": 4.86,
+        "n": 5
+      },
+      "alpha_relative": {
+        "mean": 24.877,
+        "sd": 6.211,
+        "n": 5
+      },
+      "beta_relative": {
+        "mean": 25.325,
+        "sd": 10.687,
+        "n": 5
+      },
+      "peak_frequency": {
+        "mean": 10.066,
+        "sd": 0.539,
+        "n": 5
+      },
+      "peak_height": {
+        "mean": 0.62,
+        "sd": 0.179,
+        "n": 5
+      },
+      "fit_r2": {
+        "mean": 0.982,
+        "sd": 0.01,
+        "n": 5
+      }
+    }
+  },
+  "paired_difference_EC_minus_EO": {
+    "theta_db": {
+      "mean": 3.565,
+      "sd": 2.947,
+      "n": 5
+    },
+    "alpha_db": {
+      "mean": 5.794,
+      "sd": 2.004,
+      "n": 5
+    },
+    "beta_db": {
+      "mean": 1.4,
+      "sd": 0.753,
+      "n": 5
+    },
+    "theta_relative": {
+      "mean": 2.91,
+      "sd": 9.254,
+      "n": 5
+    },
+    "alpha_relative": {
+      "mean": 18.833,
+      "sd": 7.694,
+      "n": 5
+    },
+    "beta_relative": {
+      "mean": -7.897,
+      "sd": 5.175,
+      "n": 5
+    },
+    "peak_frequency": {
+      "mean": -0.213,
+      "sd": 0.68,
+      "n": 5
+    },
+    "peak_height": {
+      "mean": 0.643,
+      "sd": 0.206,
+      "n": 5
+    }
+  },
+  "participants_with_higher_alpha_EC": {
+    "alpha_db": 5,
+    "alpha_relative": 5
+  }
+}
