@@ -1,6 +1,8 @@
-# Occipital Alpha Power in Resting-State EEG
+# Resting-State EEG: A Small Exploratory Analysis
 
-A small, reproducible analysis of **real human EEG** from the public MPI-LEMON dataset. It compares occipital alpha power (8–13 Hz) between eyes-closed and eyes-open rest, using Python and MNE.
+**This is not an independent research study.** It is a small, descriptive look at a well-known effect, kept here to show the analysis steps.
+
+A reproducible analysis of **real human EEG** from the public MPI-LEMON dataset. It compares occipital alpha power (8–13 Hz) between eyes-closed and eyes-open rest, using Python and MNE.
 
 > **Scope.** This is an exploratory, descriptive exercise with five participants. It includes no significance tests and supports no population-level or clinical conclusions. Only group-level summaries are published here.
 
